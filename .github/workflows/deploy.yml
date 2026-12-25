@@ -48,7 +48,7 @@ jobs:
       # NOTE: npx astro directly to skip prebuild (copy-assets),
       # assets come from the macOS job above
       - run: npx astro check && npx astro build
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
